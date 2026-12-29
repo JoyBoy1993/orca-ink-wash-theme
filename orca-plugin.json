@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "ink-wash",
   "name": "水墨 · Ink Wash",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "宣纸与松烟，两种明暗下的水墨配色。为 Orca 界面、聊天、代码和终端设计。",
   "engines": {
     "orca": ">=1.4.246"
@@ -38,5 +38,7 @@
   "cover": {
     "path": "images/cover.png",
     "alt": "水墨主题的宣纸和松烟配色示意，包含侧栏、Kotlin 高亮和终端。"
-  }
+  },
+  "license": "MIT",
+  "repository": "https://github.com/JoyBoy1993/orca-ink-wash-theme"
 }

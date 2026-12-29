@@ -13,10 +13,10 @@ Light and dark themes for Orca with matching terminal palettes.
 
 ## 安装
 
-需要 Orca 1.4.246 或更高版本。下载并解压 ZIP，在含有 `orca-plugin.json` 的目录中运行以下命令。
+需要 Orca 1.4.246 或更高版本。可直接通过 GitHub 安装。
 
 ```sh
-orca plugin install "$PWD" --json
+orca plugin install JoyBoy1993/orca-ink-wash-theme --json
 ```
 
 在 Linux 上将命令中的 `orca` 换成 `orca-ide`。
@@ -33,10 +33,14 @@ orca plugin install "$PWD" --json
 
 ### Install and select a theme
 
-Use Orca 1.4.246 or later. Extract the ZIP, open a terminal in the folder containing `orca-plugin.json`, and run the command above. On Linux, use `orca-ide` in place of `orca`.
+Use Orca 1.4.246 or later. Run the command above to install the theme from GitHub. On Linux, use `orca-ide` in place of `orca`.
 
 1. Search for “theme” in Orca settings. Choose **水墨 · 宣纸** for light mode and **水墨 · 松烟** for dark mode.
 2. Set the editor to follow the app theme if you previously chose a separate editor theme.
 3. Select the matching terminal palettes separately, or keep your existing terminal colors.
 
 This theme contains no executable code. Your app icon, fonts, and shortcuts stay unchanged.
+
+## 许可证 / License
+
+[MIT](LICENSE) © 2026 JoyBoy1993
