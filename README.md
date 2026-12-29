@@ -45,7 +45,7 @@ This theme contains no executable code. Your app icon, fonts, and shortcuts stay
 
 <img src="images/onyx-preview.png" alt="墨曜图标，暖白底上的黑色虎鲸首尾围成圆环，开口处有一颗银星。Onyx app icon." width="112">
 
-[PNG · 1024 × 1024](https://github.com/JoyBoy1993/orca-ink-wash-theme/releases/download/v1.0.2/Onyx.png) · [macOS · ICNS](https://github.com/JoyBoy1993/orca-ink-wash-theme/releases/download/v1.0.2/Onyx.icns)
+[PNG · 1024 × 1024](https://github.com/JoyBoy1993/orca-ink-wash-theme/releases/download/v1.0.2/Onyx.png)
 
 图标可单独使用。下载 PNG，在 Orca 设置中搜索「应用图标」，选择自定义并导入图片。安装水墨主题会保留你原来的图标。
 
