@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 2,
+  "id": "ink-wash",
+  "name": "水墨 · Ink Wash",
+  "version": "1.0.1",
+  "description": "宣纸与松烟，两种明暗下的水墨配色。为 Orca 界面、聊天、代码和终端设计。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "ink-wash-light",
+        "title": "水墨 · 宣纸",
+        "path": "themes/light.json"
+      },
+      {
+        "id": "ink-wash-dark",
+        "title": "水墨 · 松烟",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "ink-wash-light",
+        "title": "水墨 · 宣纸",
+        "path": "terminal/light.json"
+      },
+      {
+        "id": "ink-wash-dark",
+        "title": "水墨 · 松烟",
+        "path": "terminal/dark.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "水墨主题的宣纸和松烟配色示意，包含侧栏、Kotlin 高亮和终端。"
+  }
+}
